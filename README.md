@@ -1,3 +1,5 @@
+
+
 # flink190
 Examples about Apache Flink 1.9.0 for self learning purpose.
 
@@ -112,7 +114,7 @@ IntervalJoinExample
 TimeoutAlert
 
 ###
-[Flink实践|Flink Window的5个使用小技巧]（https://mp.weixin.qq.com/s/Pmnc1uV-stTZ5LLQhSupcw）
+[Flink实践|Flink Window的5个使用小技巧](https://mp.weixin.qq.com/s/Pmnc1uV-stTZ5LLQhSupcw)
 MapStateDedup
 WindowDedup
 DailyWindowContinuousTrigger
